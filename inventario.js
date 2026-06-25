@@ -33,7 +33,7 @@ productos.forEach(producto => console.log("Flecha:", producto.nombre));
 
 console.log("\n--- 2. MAP ---");
 
-const etiquetas = productos.map(p => `PRODUCTO: ${p.nombre} $${p.precio}`);
+const etiquetas = productos.map(p => `PRODUCTO: ${p.nombre} - $${p.precio.toFixed(2)}`);
 console.log(etiquetas);
 
 console.log("\n--- 3. FILTER ---");
